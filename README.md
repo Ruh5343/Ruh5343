@@ -1,16 +1,46 @@
-## Hi there 👋
+# Hi, I'm Tashbee Tanzim Ruhanee
 
-<!--
-**Ruh5343/Ruh5343** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science student at Prime University, Dhaka  
+Aspiring Software Engineer focused on Data Structures & Algorithms  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About Me
+- Studying Computer Science & Engineering  
+- Currently learning Data Structures & Algorithms  
+- Interested in problem-solving and competitive programming  
+- Working with C and C++  
+
+---
+
+## Skills
+- Programming: C, C++, Basic Java  
+- Concepts: Object-Oriented Programming (OOP), Data Structures (Beginner)  
+- Tools: GitHub, Codeforces, LeetCode  
+
+---
+
+## Project
+**Quiz Game (C++)**
+- Console-based application using OOP  
+- Features score tracking and user interaction  
+- Built to practice core programming concepts  
+
+---
+
+## Competitive Programming
+- Regularly practicing on Codeforces and LeetCode  
+- Focused on improving logic and efficiency  
+
+---
+
+## Links
+- LinkedIn: https://www.linkedin.com/in/tashbee-tanzim-b30216399  
+- GitHub: https://github.com/Ruh5343  
+- Codeforces: https://codeforces.com/profile/Ruhanee  
+- LeetCode: https://leetcode.com/u/Ruhanee/  
+
+---
+
+## Goal
+To become a skilled software engineer with strong problem-solving ability and a solid foundation in Data Structures & Algorithms.
