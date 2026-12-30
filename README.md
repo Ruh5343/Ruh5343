@@ -38,7 +38,7 @@ Aspiring Software Engineer focused on Data Structures & Algorithms
 - LinkedIn: https://www.linkedin.com/in/tashbee-tanzim-b30216399  
 - GitHub: https://github.com/Ruh5343  
 - Codeforces: https://codeforces.com/profile/Ruhanee  
-- LeetCode: https://leetcode.com/u/Ruhanee/  
+- LeetCode: [https://leetcode.com/u/Ruhanee/](https://leetcode.com/u/9Ve4thNqdH/)  
 
 ---
 
