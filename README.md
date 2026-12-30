@@ -14,7 +14,7 @@ Aspiring Software Engineer focused on Data Structures & Algorithms
 ---
 
 ## Skills
-- Programming: C, C++, Basic Java  
+- Programming: C, C++, Basic Java, SQL  
 - Concepts: Object-Oriented Programming (OOP), Data Structures (Beginner)  
 - Tools: GitHub, Codeforces, LeetCode  
 
